@@ -7,7 +7,7 @@ The application uses the GitHub Public API to fetch details of any GitHub user a
 
 This project was developed as part of a backend internship assignment to demonstrate API integration, database handling, and REST API development.
 
----
+
 
 ## Features
 
@@ -19,7 +19,7 @@ This project was developed as part of a backend internship assignment to demonst
 * RESTful API structure
 * Error handling for invalid usernames and database operations
 
----
+
 
 ## Technologies Used
 
@@ -31,7 +31,7 @@ This project was developed as part of a backend internship assignment to demonst
 * dotenv
 * cors
 
----
+
 
 ## Project Structure
 
@@ -57,7 +57,7 @@ github-profile-analyzer/
 └── README.md
 ```
 
----
+
 
 ## API Endpoints
 
@@ -81,7 +81,7 @@ POST /api/analyze/octocat
 GET /api/profiles
 ```
 
----
+
 
 ### Get a Single Profile
 
@@ -95,7 +95,7 @@ Example:
 GET /api/profiles/octocat
 ```
 
----
+
 
 ## Database Schema
 
@@ -115,7 +115,7 @@ CREATE TABLE profiles (
 );
 ```
 
----
+
 
 ## Environment Variables
 
@@ -130,7 +130,7 @@ DB_PASSWORD=yourpassword
 DB_NAME=github_analyzer
 ```
 
----
+
 
 ## Installation & Setup
 
@@ -158,7 +158,7 @@ The server will run on:
 http://localhost:5000
 ```
 
----
+
 
 ## Sample API Response
 
@@ -173,7 +173,7 @@ http://localhost:5000
 }
 ```
 
----
+
 
 ## Deployment
 
@@ -183,7 +183,7 @@ Live API URL:
 ADD_YOUR_DEPLOYMENT_LINK_HERE
 ```
 
----
+
 
 ## Possible Improvements
 
@@ -193,7 +193,7 @@ ADD_YOUR_DEPLOYMENT_LINK_HERE
 * Pagination support
 * Analytics dashboard
 
----
+
 
 ## Author
 
